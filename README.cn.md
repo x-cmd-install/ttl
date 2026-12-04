@@ -14,11 +14,11 @@ x install ttl
 
 ## 代码洞察
 
-合计: **24,774** 行代码（覆盖前 5 种语言、共 **59** 个文件）。
+合计: **25,199** 行代码（覆盖前 5 种语言、共 **59** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 24,490 | 2,089 | 2,917 | 50 |
+| Rust | 24,915 | 2,097 | 2,956 | 50 |
 | Sh | 127 | 29 | 30 | 3 |
 | Python | 83 | 0 | 7 | 2 |
 | Toml | 57 | 38 | 24 | 2 |
@@ -31,39 +31,39 @@ x install ttl
 
 ## 发布
 
-- **最新版本**: `v0.26.0` (2026-11-14)
-- **最近提交**: 2026-11-24
+- **最新版本**: `v0.27.0` (2026-12-04)
+- **最近提交**: 2026-12-04
 - **Release 含资产**: 6 个
 
 ## 流行度
 
-- **Star**: 1,507 · **Fork**: 93 · **开放 issue**: 32 · **贡献者**: 6
+- **Star**: 1,507 · **Fork**: 94 · **开放 issue**: 32 · **贡献者**: 6
 
 ## 累计统计
 
-- **发布数**: 46 · **已合并 PR**: 111 · **开放 PR**: 1 · **已关闭 issue**: 31 · **开放 issue**: 1 · **提交数**: 356
+- **发布数**: 47 · **已合并 PR**: 113 · **开放 PR**: 0 · **已关闭 issue**: 32 · **开放 issue**: 0 · **提交数**: 359
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 2 | 18 | 1 | 1 | 1 | 20 |
-| last60d | 2026-10-04 | 4 | 41 | 1 | 1 | 1 | 46 |
-| 90d | 2026-09-04 | 5 | 44 | 1 | 2 | 1 | 51 |
-| last180d | 2026-06-06 | 10 | 85 | 1 | 3 | 1 | 107 |
-| 360d | 2025-12-08 | 46 | 111 | 1 | 31 | 1 | 326 |
-| last720d | 2024-12-13 | 46 | 111 | 1 | 31 | 1 | 356 |
+| 30d | 2026-11-04 | 3 | 20 | 0 | 2 | 0 | 23 |
+| last60d | 2026-10-05 | 5 | 43 | 0 | 2 | 0 | 49 |
+| 90d | 2026-09-05 | 6 | 46 | 0 | 3 | 0 | 54 |
+| last180d | 2026-06-07 | 11 | 87 | 0 | 4 | 0 | 110 |
+| 360d | 2025-12-09 | 47 | 113 | 0 | 32 | 0 | 329 |
+| last720d | 2024-12-14 | 47 | 113 | 0 | 32 | 0 | 359 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [SHA256SUMS](https://github.com/lance0/ttl/releases/download/v0.26.0/SHA256SUMS) | 505 B | `other` |
-| [ttl-aarch64-apple-darwin.tar.gz](https://github.com/lance0/ttl/releases/download/v0.26.0/ttl-aarch64-apple-darwin.tar.gz) | 3.8 MiB | `native/darwin/arm64` |
-| [ttl-aarch64-unknown-linux-gnu.tar.gz](https://github.com/lance0/ttl/releases/download/v0.26.0/ttl-aarch64-unknown-linux-gnu.tar.gz) | 3.9 MiB | `native/linux/arm64/glibc` |
-| [ttl-aarch64-unknown-linux-musl.tar.gz](https://github.com/lance0/ttl/releases/download/v0.26.0/ttl-aarch64-unknown-linux-musl.tar.gz) | 4.0 MiB | `native/linux/arm64/musl` |
-| [ttl-x86_64-apple-darwin.tar.gz](https://github.com/lance0/ttl/releases/download/v0.26.0/ttl-x86_64-apple-darwin.tar.gz) | 4.1 MiB | `native/darwin/x64` |
-| [ttl-x86_64-unknown-linux-musl.tar.gz](https://github.com/lance0/ttl/releases/download/v0.26.0/ttl-x86_64-unknown-linux-musl.tar.gz) | 4.3 MiB | `native/linux/x64/musl` |
+| [SHA256SUMS](https://github.com/lance0/ttl/releases/download/v0.27.0/SHA256SUMS) | 505 B | `other` |
+| [ttl-aarch64-apple-darwin.tar.gz](https://github.com/lance0/ttl/releases/download/v0.27.0/ttl-aarch64-apple-darwin.tar.gz) | 3.8 MiB | `native/darwin/arm64` |
+| [ttl-aarch64-unknown-linux-gnu.tar.gz](https://github.com/lance0/ttl/releases/download/v0.27.0/ttl-aarch64-unknown-linux-gnu.tar.gz) | 3.8 MiB | `native/linux/arm64/glibc` |
+| [ttl-aarch64-unknown-linux-musl.tar.gz](https://github.com/lance0/ttl/releases/download/v0.27.0/ttl-aarch64-unknown-linux-musl.tar.gz) | 3.9 MiB | `native/linux/arm64/musl` |
+| [ttl-x86_64-apple-darwin.tar.gz](https://github.com/lance0/ttl/releases/download/v0.27.0/ttl-x86_64-apple-darwin.tar.gz) | 4.1 MiB | `native/darwin/x64` |
+| [ttl-x86_64-unknown-linux-musl.tar.gz](https://github.com/lance0/ttl/releases/download/v0.27.0/ttl-x86_64-unknown-linux-musl.tar.gz) | 4.4 MiB | `native/linux/x64/musl` |
 
 ## 改进这些数据
 
@@ -74,4 +74,4 @@ ttl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261203.yml` · 2026-12-03T04:04:16Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T13:30:05Z._
