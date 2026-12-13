@@ -47,12 +47,12 @@ Total: **25,454** lines of code across **59** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 5 | 21 | 1 | 3 | 0 | 24 |
-| last60d | 2026-10-13 | 7 | 47 | 1 | 4 | 0 | 55 |
-| 90d | 2026-09-13 | 8 | 50 | 1 | 4 | 0 | 60 |
-| last180d | 2026-06-15 | 12 | 81 | 1 | 6 | 0 | 109 |
-| 360d | 2025-12-17 | 49 | 117 | 1 | 34 | 0 | 335 |
-| last720d | 2024-12-22 | 49 | 117 | 1 | 34 | 0 | 365 |
+| 30d | 2026-11-13 | 5 | 12 | 1 | 3 | 0 | 12 |
+| last60d | 2026-10-14 | 7 | 46 | 1 | 4 | 0 | 31 |
+| 90d | 2026-09-14 | 8 | 50 | 1 | 4 | 0 | 55 |
+| last180d | 2026-06-16 | 12 | 81 | 1 | 6 | 0 | 109 |
+| 360d | 2025-12-18 | 49 | 117 | 1 | 34 | 0 | 335 |
+| last720d | 2024-12-23 | 49 | 117 | 1 | 34 | 0 | 365 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for ttl lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:11:53Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:23:49Z._
