@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 505,
       "digest": "sha256:e21de3a8c08f5bdaf6afe1ff3977371f57d017e9b928a9efd72d9377d8616bf3",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-12-22T14:03:33Z",
       "updated_at": "2026-12-22T14:03:34Z",
       "browser_download_url": "https://github.com/lance0/ttl/releases/download/v0.28.0/SHA256SUMS"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4043996,
       "digest": "sha256:89a42bcee757a05457ab71bb373fa6d09c631b8e48abe67c11a88ce0583de445",
-      "download_count": 98,
+      "download_count": 106,
       "created_at": "2026-12-22T14:03:33Z",
       "updated_at": "2026-12-22T14:03:35Z",
       "browser_download_url": "https://github.com/lance0/ttl/releases/download/v0.28.0/ttl-aarch64-apple-darwin.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4114038,
       "digest": "sha256:8f6cfd2c44f24bed0d8efcde0ce9cd05637e3c8610da5cb2709988564b6f8cbc",
-      "download_count": 17,
+      "download_count": 20,
       "created_at": "2026-12-22T14:03:33Z",
       "updated_at": "2026-12-22T14:03:35Z",
       "browser_download_url": "https://github.com/lance0/ttl/releases/download/v0.28.0/ttl-aarch64-unknown-linux-gnu.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4208268,
       "digest": "sha256:5700ce2fbd881df259967a5688d5f0feb1faf92b79cc0d16daea90926f6fa5c9",
-      "download_count": 13,
+      "download_count": 15,
       "created_at": "2026-12-22T14:03:33Z",
       "updated_at": "2026-12-22T14:03:34Z",
       "browser_download_url": "https://github.com/lance0/ttl/releases/download/v0.28.0/ttl-aarch64-unknown-linux-musl.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4376506,
       "digest": "sha256:53286d108047a24095b86eaadfe9bad5155964f06d4bba363bea7c4ef38940a0",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-12-22T14:03:33Z",
       "updated_at": "2026-12-22T14:03:34Z",
       "browser_download_url": "https://github.com/lance0/ttl/releases/download/v0.28.0/ttl-x86_64-apple-darwin.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4584702,
       "digest": "sha256:537c66e613e42acca54bfddc1291ffbe734038293e241a46e91a04f580baafb0",
-      "download_count": 96,
+      "download_count": 113,
       "created_at": "2026-12-22T14:03:33Z",
       "updated_at": "2026-12-22T14:03:34Z",
       "browser_download_url": "https://github.com/lance0/ttl/releases/download/v0.28.0/ttl-x86_64-unknown-linux-musl.tar.gz"
